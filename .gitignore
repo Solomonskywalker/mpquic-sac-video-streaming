@@ -19,6 +19,8 @@ data/processed/
 # Experiment outputs
 results/
 logs/
+build/
+models/
 
 # System files
 .DS_Store

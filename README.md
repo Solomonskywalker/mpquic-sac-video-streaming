@@ -222,15 +222,15 @@ The project is currently in the environment setup and implementation stage.
 | Python virtual environment | Prepared |
 | Go environment | Installed |
 | GitHub repository | Created |
-| MPQUIC implementation | Under investigation |
-| MPQUIC client/server testing | Pending |
-| Wi-Fi and LTE network emulation | Pending |
-| Video streaming server | Pending |
+| MPQUIC implementation | Pinned Go checkout with project overlay; build verification pending |
+| MPQUIC client/server testing | Prior Round Robin transfer recorded; revised programs need Linux validation |
+| Wi-Fi and LTE network emulation | Scripts prepared; existing host setup needs verification |
+| Video streaming server | Implemented with Round Robin, MinRTT, and weighted scheduling |
 | Network trace preparation | Pending |
-| SAC environment | Pending |
-| SAC scheduler integration | Pending |
-| Model training | Pending |
-| Experimental evaluation | Pending |
+| SAC environment | Live Gymnasium environment implemented; Linux validation pending |
+| SAC scheduler integration | Server-side control loop implemented; Linux validation pending |
+| Model training | Script prepared; no trained model or result yet |
+| Experimental evaluation | Repeatable runner and analysis prepared; five-run results pending |
 
 ## 9. Collaboration
 
@@ -280,3 +280,79 @@ All performance claims will be based on experimental results and comparisons wit
 **Repository:** https://github.com/Solomonskywalker/mpquic-sac-video-streaming
 
 **Project:** Deep Reinforcement Learning for Adaptive Multipath QUIC Video Streaming
+
+## 11. Reproducible Linux experiment (current prototype)
+
+The runnable experiment sources are in `go_overlay/`, `experiments/`, and
+`environment/`. `experiments/prepare_go.sh` checks out the pinned MPQUIC revision,
+copies the project client and server into that checkout, builds both programs, and
+runs the server scheduler test. The nested `mpquic/mp-quic-go/` checkout is a build
+dependency, not the source of truth for the project additions.
+
+The two emulated links are configured by `environment/setup_network.sh` and
+`environment/shaping.sh`. Their addresses and all shaping values are documented
+in [the topology guide](environment/TOPOLOGY.md). The live namespaces exist in
+the Linux kernel on the machine running the experiment.
+
+On an Ubuntu Linux host, install Go 1.26+, Python 3.12+, `iproute2`, `tc`, `ping`, and
+the Python packages in `requirements.txt`. Create a fresh Python virtual
+environment and install requirements:
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+If the repository was copied from another machine, recreate `.venv` on the
+Linux host. Virtual environments contain absolute interpreter paths and are
+not portable. Check with `.venv/bin/python --version` before training.
+
+If the `mpquic-client` and `mpquic-server` namespaces do not exist, create them:
+
+```bash
+sudo bash environment/setup_network.sh
+```
+
+This script refuses to replace existing namespaces. Inspect your existing setup
+before using it. The runner applies the requested shaping profile to both
+directions of both links. To train and evaluate:
+
+```bash
+bash experiments/run_linux.sh train dynamic 1
+bash experiments/run_linux.sh round-robin dynamic 5
+bash experiments/run_linux.sh min-rtt dynamic 5
+bash experiments/run_linux.sh sac dynamic 5
+```
+
+The `dynamic` profile begins with the baseline links, degrades Wi-Fi after 20
+seconds, and restores it after another 20 seconds. Static profiles are
+`baseline`, `wifi_degraded`, and `lte_degraded`. `QUALITY=360p`, `SEGMENTS=184`,
+`TRAIN_SEGMENTS=16`, and `TRAIN_TIMESTEPS=2000` are defaults; override them as
+environment variables for pilot runs. The runner asks for sudo once, then runs
+the client and server inside their namespaces. The SAC agent runs outside the
+namespaces and controls server-side packet scheduling through a Unix socket.
+
+Each run saves client segment data, server path telemetry, client receiver qlog,
+logs, and environment versions below `results/`. Summarize a completed five-run
+experiment with:
+
+```bash
+.venv/bin/python experiments/analyze.py results/ROUND_ROBIN_DIRECTORY --source datasets/video_segments
+```
+
+Use the actual directory printed by the runner. The summary reports application
+goodput, a **modeled** playback startup and rebuffer time, a fixed-quality QoE
+proxy, and receiver out-of-order data-packet rate. The QoE proxy is video
+duration minus 4.3 times modeled rebuffer seconds and startup seconds. The OFO
+rate counts received data packets containing a new STREAM frame beyond the next
+contiguous stream byte, divided by received data packets. It is measured from
+client qlog, not inferred from throughput. The playback metrics are a buffer
+model, not observations from an instrumented video player. Do not compare these
+results as player-measured QoE or claim SAC improves a baseline until the Linux
+runs, validation, and statistical comparison are complete.
+
+After analyzing all three scheduler directories, create the comparison matrix:
+
+```bash
+.venv/bin/python experiments/compare.py results/ROUND_ROBIN_DIRECTORY/summary.json results/MIN_RTT_DIRECTORY/summary.json results/SAC_DIRECTORY/summary.json
+```
