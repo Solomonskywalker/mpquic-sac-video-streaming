@@ -1,0 +1,199 @@
+{
+  "runs": [
+    {
+      "run_dir": "results/min-rtt_dynamic_20261219T225242Z/run_01",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.3775069999999,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5163900595825652,
+      "startup_seconds": 0.09390000000000001,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 734.1144330000001,
+      "server_path_bytes": {
+        "0": 32812058,
+        "1": 15312033
+      },
+      "server_peak_heap_bytes": 3453944,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34314,
+        "ofo_packets": 20317,
+        "ofo_packet_rate": 0.5920906918458938,
+        "by_path": {
+          "0": {
+            "data_packets": 23439,
+            "ofo_packets": 18293
+          },
+          "1": {
+            "data_packets": 10875,
+            "ofo_packets": 2024
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "results/min-rtt_dynamic_20261219T225242Z/run_02",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.37729,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.51639021427632,
+      "startup_seconds": 0.096459,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 734.1118740000001,
+      "server_path_bytes": {
+        "0": 33317028,
+        "1": 14813683
+      },
+      "server_peak_heap_bytes": 3476720,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34301,
+        "ofo_packets": 20347,
+        "ofo_packet_rate": 0.593189702924113,
+        "by_path": {
+          "0": {
+            "data_packets": 23772,
+            "ofo_packets": 18258
+          },
+          "1": {
+            "data_packets": 10529,
+            "ofo_packets": 2089
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "results/min-rtt_dynamic_20261219T225242Z/run_03",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.352019,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5164082299603557,
+      "startup_seconds": 0.088562,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 734.119771,
+      "server_path_bytes": {
+        "0": 34105052,
+        "1": 14024711
+      },
+      "server_peak_heap_bytes": 3451872,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34319,
+        "ofo_packets": 20677,
+        "ofo_packet_rate": 0.6024942451703138,
+        "by_path": {
+          "0": {
+            "data_packets": 24341,
+            "ofo_packets": 18685
+          },
+          "1": {
+            "data_packets": 9978,
+            "ofo_packets": 1992
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "results/min-rtt_dynamic_20261219T225242Z/run_04",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.400487,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5163736782523726,
+      "startup_seconds": 0.123345,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 734.0849880000001,
+      "server_path_bytes": {
+        "0": 32353333,
+        "1": 15800850
+      },
+      "server_peak_heap_bytes": 3471928,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34300,
+        "ofo_packets": 20375,
+        "ofo_packet_rate": 0.5940233236151603,
+        "by_path": {
+          "0": {
+            "data_packets": 23076,
+            "ofo_packets": 18241
+          },
+          "1": {
+            "data_packets": 11224,
+            "ofo_packets": 2134
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "results/min-rtt_dynamic_20261219T225242Z/run_05",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.390553,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.516380759592816,
+      "startup_seconds": 0.101783,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 734.1065500000001,
+      "server_path_bytes": {
+        "0": 33230644,
+        "1": 14964712
+      },
+      "server_peak_heap_bytes": 3424896,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34323,
+        "ofo_packets": 20532,
+        "ofo_packet_rate": 0.5981994580893278,
+        "by_path": {
+          "0": {
+            "data_packets": 23691,
+            "ofo_packets": 18378
+          },
+          "1": {
+            "data_packets": 10632,
+            "ofo_packets": 2154
+          }
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "goodput_mbps": {
+      "mean": 0.5163885883328859,
+      "stdev": 1.2982694917939333e-05
+    },
+    "startup_seconds": {
+      "mean": 0.1008098,
+      "stdev": 0.013467235785416393
+    },
+    "modeled_rebuffer_seconds": {
+      "mean": 0.0,
+      "stdev": 0.0
+    },
+    "qoe_proxy_seconds": {
+      "mean": 734.1075232000001,
+      "stdev": 0.013467235785404647
+    },
+    "server_peak_heap_bytes": {
+      "mean": 3455872,
+      "stdev": 20442.9939098949
+    },
+    "ofo_packet_rate": {
+      "mean": 0.5959994843289618,
+      "stdev": 0.004304083651549826
+    },
+    "sac_inference_mean_ms": {
+      "mean": null,
+      "stdev": null
+    }
+  }
+}

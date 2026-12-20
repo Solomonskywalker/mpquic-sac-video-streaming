@@ -232,7 +232,12 @@ The project is currently in the environment setup and implementation stage.
 | Model training | Script prepared; no trained model or result yet |
 | Experimental evaluation | Repeatable runner and analysis prepared; five-run results pending |
 
-## 9. Collaboration
+## 9. Experimental results
+
+The latest Linux testbed results and run-count caveats are documented in
+[`documentation/EXPERIMENT_RESULTS.md`](documentation/EXPERIMENT_RESULTS.md).
+
+## 10. Collaboration
 
 Team members can contribute through separate Git branches.
 
