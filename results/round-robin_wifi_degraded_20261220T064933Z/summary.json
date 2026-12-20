@@ -1,0 +1,166 @@
+{
+  "runs": [
+    {
+      "run_dir": "results/round-robin_wifi_degraded_20261220T064933Z/run_01",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.71817,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5161473238624609,
+      "startup_seconds": 0.31930000000000003,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.889033,
+      "server_path_bytes": {
+        "0": 12370065,
+        "1": 36282844
+      },
+      "server_peak_heap_bytes": 3416552,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34315,
+        "ofo_packets": 22998,
+        "ofo_packet_rate": 0.6702025353344019,
+        "by_path": {
+          "0": {
+            "data_packets": 8526,
+            "ofo_packets": 2704
+          },
+          "1": {
+            "data_packets": 25789,
+            "ofo_packets": 20294
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "results/round-robin_wifi_degraded_20261220T064933Z/run_02",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.672256,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5161800260778854,
+      "startup_seconds": 0.262791,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.945542,
+      "server_path_bytes": {
+        "0": 12229565,
+        "1": 36506578
+      },
+      "server_peak_heap_bytes": 3422632,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34313,
+        "ofo_packets": 23464,
+        "ofo_packet_rate": 0.6838224579605398,
+        "by_path": {
+          "1": {
+            "data_packets": 25928,
+            "ofo_packets": 20700
+          },
+          "0": {
+            "data_packets": 8385,
+            "ofo_packets": 2764
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "results/round-robin_wifi_degraded_20261220T064933Z/run_03",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.701727,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5161590349018169,
+      "startup_seconds": 0.31865899999999997,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.889674,
+      "server_path_bytes": {
+        "0": 13642001,
+        "1": 35082614
+      },
+      "server_peak_heap_bytes": 3365408,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34301,
+        "ofo_packets": 22777,
+        "ofo_packet_rate": 0.6640331185679718,
+        "by_path": {
+          "1": {
+            "data_packets": 24905,
+            "ofo_packets": 19784
+          },
+          "0": {
+            "data_packets": 9396,
+            "ofo_packets": 2993
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "results/round-robin_wifi_degraded_20261220T064933Z/run_04",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.8652950000001,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5160425620873461,
+      "startup_seconds": 0.454743,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.75359,
+      "server_path_bytes": {
+        "0": 12072660,
+        "1": 36598917
+      },
+      "server_peak_heap_bytes": 3443048,
+      "sac_inference": null,
+      "ofo": {
+        "data_packets": 34299,
+        "ofo_packets": 23232,
+        "ofo_packet_rate": 0.6773375317064637,
+        "by_path": {
+          "1": {
+            "data_packets": 26025,
+            "ofo_packets": 20543
+          },
+          "0": {
+            "data_packets": 8274,
+            "ofo_packets": 2689
+          }
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "goodput_mbps": {
+      "mean": 0.5161322367323773,
+      "stdev": 6.129471669737102e-05
+    },
+    "startup_seconds": {
+      "mean": 0.33887325,
+      "stdev": 0.08166197758392009
+    },
+    "modeled_rebuffer_seconds": {
+      "mean": 0.0,
+      "stdev": 0.0
+    },
+    "qoe_proxy_seconds": {
+      "mean": 733.86945975,
+      "stdev": 0.08166197758392398
+    },
+    "server_peak_heap_bytes": {
+      "mean": 3411910,
+      "stdev": 33007.67837943166
+    },
+    "ofo_packet_rate": {
+      "mean": 0.6738489108923442,
+      "stdev": 0.008588518497990754
+    },
+    "sac_inference_mean_ms": {
+      "mean": null,
+      "stdev": null
+    }
+  }
+}
