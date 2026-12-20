@@ -1,0 +1,219 @@
+{
+  "runs": [
+    {
+      "run_dir": "/home/rescueadmin/mpquic-sac-video-streaming/results/sac_lte_degraded_20261220T091451Z/run_01/episode_0001",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 725.130042,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.515854153509199,
+      "startup_seconds": 0.646971,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.561362,
+      "server_path_bytes": {
+        "0": 42250366,
+        "1": 6438538
+      },
+      "server_peak_heap_bytes": 3396888,
+      "sac_inference": {
+        "calls": 1378,
+        "mean_ms": 9.772453957954296,
+        "max_ms": 142.15398499800358
+      },
+      "ofo": {
+        "data_packets": 34552,
+        "ofo_packets": 27596,
+        "ofo_packet_rate": 0.7986802500578838,
+        "by_path": {
+          "0": {
+            "data_packets": 30156,
+            "ofo_packets": 26545
+          },
+          "1": {
+            "data_packets": 4396,
+            "ofo_packets": 1051
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "/home/rescueadmin/mpquic-sac-video-streaming/results/sac_lte_degraded_20261220T091451Z/run_02/episode_0001",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.916494,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5160061153195391,
+      "startup_seconds": 0.442821,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.7655120000001,
+      "server_path_bytes": {
+        "0": 42387192,
+        "1": 6289381
+      },
+      "server_peak_heap_bytes": 3370856,
+      "sac_inference": {
+        "calls": 1378,
+        "mean_ms": 9.423949444329931,
+        "max_ms": 24.87460600968916
+      },
+      "ofo": {
+        "data_packets": 34501,
+        "ofo_packets": 27463,
+        "ofo_packet_rate": 0.7960059128720907,
+        "by_path": {
+          "0": {
+            "data_packets": 30262,
+            "ofo_packets": 26424
+          },
+          "1": {
+            "data_packets": 4239,
+            "ofo_packets": 1039
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "/home/rescueadmin/mpquic-sac-video-streaming/results/sac_lte_degraded_20261220T091451Z/run_03/episode_0001",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 725.023763,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5159297709804858,
+      "startup_seconds": 0.620668,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.587665,
+      "server_path_bytes": {
+        "0": 42027944,
+        "1": 6619035
+      },
+      "server_peak_heap_bytes": 3374992,
+      "sac_inference": {
+        "calls": 1377,
+        "mean_ms": 9.645538875138127,
+        "max_ms": 25.98608900734689
+      },
+      "ofo": {
+        "data_packets": 34515,
+        "ofo_packets": 27001,
+        "ofo_packet_rate": 0.7822975517890772,
+        "by_path": {
+          "0": {
+            "data_packets": 30014,
+            "ofo_packets": 26061
+          },
+          "1": {
+            "data_packets": 4501,
+            "ofo_packets": 940
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "/home/rescueadmin/mpquic-sac-video-streaming/results/sac_lte_degraded_20261220T091451Z/run_04/episode_0001",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.767272,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5161123555810891,
+      "startup_seconds": 0.271113,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.93722,
+      "server_path_bytes": {
+        "0": 42330789,
+        "1": 6354156
+      },
+      "server_peak_heap_bytes": 3343248,
+      "sac_inference": {
+        "calls": 1378,
+        "mean_ms": 9.509599484422674,
+        "max_ms": 22.83995199832134
+      },
+      "ofo": {
+        "data_packets": 34547,
+        "ofo_packets": 27146,
+        "ofo_packet_rate": 0.7857701102845399,
+        "by_path": {
+          "0": {
+            "data_packets": 30232,
+            "ofo_packets": 26187
+          },
+          "1": {
+            "data_packets": 4315,
+            "ofo_packets": 959
+          }
+        }
+      }
+    },
+    {
+      "run_dir": "/home/rescueadmin/mpquic-sac-video-streaming/results/sac_lte_degraded_20261220T091451Z/run_05/episode_0001",
+      "segments": 184,
+      "quality": "360p",
+      "bytes_received": 46757668,
+      "duration_seconds": 724.867577,
+      "duration_kind": "wall",
+      "goodput_mbps": 0.5160409375021612,
+      "startup_seconds": 0.462505,
+      "modeled_rebuffer_seconds": 0.0,
+      "qoe_proxy_seconds": 733.7458280000001,
+      "server_path_bytes": {
+        "0": 42410948,
+        "1": 6355197
+      },
+      "server_peak_heap_bytes": 3354064,
+      "sac_inference": {
+        "calls": 1378,
+        "mean_ms": 9.396358385328721,
+        "max_ms": 24.472891993355006
+      },
+      "ofo": {
+        "data_packets": 34539,
+        "ofo_packets": 27483,
+        "ofo_packet_rate": 0.7957091982975767,
+        "by_path": {
+          "0": {
+            "data_packets": 30273,
+            "ofo_packets": 26372
+          },
+          "1": {
+            "data_packets": 4266,
+            "ofo_packets": 1111
+          }
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "goodput_mbps": {
+      "mean": 0.5159886665784948,
+      "stdev": 9.987258715978592e-05
+    },
+    "startup_seconds": {
+      "mean": 0.4888156,
+      "stdev": 0.15215153538758652
+    },
+    "modeled_rebuffer_seconds": {
+      "mean": 0.0,
+      "stdev": 0.0
+    },
+    "qoe_proxy_seconds": {
+      "mean": 733.7195174000001,
+      "stdev": 0.1521515353875916
+    },
+    "server_peak_heap_bytes": {
+      "mean": 3368009.6,
+      "stdev": 20606.033601836138
+    },
+    "ofo_packet_rate": {
+      "mean": 0.7916926046602336,
+      "stdev": 0.007192144994076304
+    },
+    "sac_inference_mean_ms": {
+      "mean": 9.54958002943475,
+      "stdev": 0.15790760605355314
+    }
+  }
+}
